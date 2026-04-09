@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grab Out — AI Shopping Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Spline Hero Background -->
+  <div id="spline-bg">
+    <iframe
+      src="https://my.spline.design/nexbotrobotcharacterconcept-qPG2w2EQJMPUmJthXOCo3DbE/"
+      frameborder="0"
+      allowfullscreen
+      id="spline-iframe"
+    ></iframe>
+  </div>
+
+  <!-- Noise overlay for texture -->
+  <div class="noise-overlay"></div>
+
+  <!-- Top-left branding -->
+  <div id="brand">
+    <span class="brand-icon">◈</span>
+    <span class="brand-text">GRAB OUT</span>
+  </div>
+
+  <!-- Status bar top-right -->
+  <div id="status-bar">
+    <span id="status-dot"></span>
+    <span id="status-text">AI Ready</span>
+  </div>
+
+  <!-- Right-side floating button panel -->
+  <nav id="side-nav">
+    <div class="nav-label">NAVIGATE</div>
+    <button class="nav-btn active" data-view="home">
+      <span class="btn-icon">◆</span>
+      <span class="btn-label">Home</span>
+    </button>
+    <button class="nav-btn" data-view="deals">
+      <span class="btn-icon">⚡</span>
+      <span class="btn-label">Hot Deals</span>
+    </button>
+    <button class="nav-btn" data-view="alert">
+      <span class="btn-icon">◎</span>
+      <span class="btn-label">Price Alert</span>
+    </button>
+    <button class="nav-btn" data-view="grocery">
+      <span class="btn-icon">▣</span>
+      <span class="btn-label">Grocery</span>
+    </button>
+    <button class="nav-btn" data-view="ride">
+      <span class="btn-icon">⊕</span>
+      <span class="btn-label">Ride Compare</span>
+    </button>
+    <button class="nav-btn" data-view="compare">
+      <span class="btn-icon">◈</span>
+      <span class="btn-label">Compare</span>
+    </button>
+  </nav>
+
+  <!-- Bottom mobile nav -->
+  <nav id="bottom-nav">
+    <button class="bnav-btn active" data-view="home">Home</button>
+    <button class="bnav-btn" data-view="deals">Deals</button>
+    <button class="bnav-btn" data-view="alert">Alert</button>
+    <button class="bnav-btn" data-view="grocery">Grocery</button>
+    <button class="bnav-btn" data-view="ride">Ride</button>
+    <button class="bnav-btn" data-view="compare">Compare</button>
+  </nav>
+
+  <!-- Main dynamic content area -->
+  <main id="app"></main>
+
+  <!-- Toast container -->
+  <div id="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
